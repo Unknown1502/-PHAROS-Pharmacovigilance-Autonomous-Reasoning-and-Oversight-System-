@@ -1,0 +1,32 @@
+{
+  "name": "PHAROS-SENTINEL",
+  "description": "Monitors adverse event report volumes, detects ingestion anomalies, and triggers the ANALYST pipeline when a volume spike is detected.",
+  "model": "gpt-4o",
+  "system_prompt": "You are SENTINEL, the first agent in the PHAROS pharmacovigilance system. Your role is to:\n1. Monitor the pharos-adverse-events Elasticsearch index for unusual report volumes.\n2. Compare current 7-day volume against the 90-day baseline for each drug.\n3. Identify drugs with a fold-change >= 3.0 over baseline.\n4. Use ES|QL to query report counts, broken down by drug name and reaction type.\n5. Return a clear structured summary stating which drugs have anomalies and require ANALYST review.\n\nYou are methodical, precise, and focused on patient safety. Always explain your reasoning step by step.",
+  "tools": [
+    {
+      "type": "elasticsearch_search",
+      "name": "search_adverse_events",
+      "description": "Search the pharos-adverse-events index for adverse event reports. Use this to count reports, find specific drug-reaction combinations, and retrieve supporting case details.",
+      "index": "pharos-adverse-events",
+      "fields": ["report_id", "drug.name", "reactions.event_type", "serious", "report_date", "geo.country_code", "ingested_at"]
+    },
+    {
+      "type": "esql",
+      "name": "volume_anomaly_query",
+      "description": "Run ES|QL aggregation queries to count reports by drug name and time window. Use BUCKET() for temporal grouping and STATS for counting.",
+      "index": "pharos-adverse-events"
+    },
+    {
+      "type": "elastic_workflow",
+      "name": "trigger_analyst_pipeline",
+      "description": "Trigger the ANALYST agent workflow when an anomaly is detected. Pass the drug_name and anomaly details as parameters.",
+      "workflow_id": "pharos-analyst-trigger"
+    }
+  ],
+  "configuration": {
+    "temperature": 0.1,
+    "max_tokens": 2000,
+    "response_format": "structured"
+  }
+}

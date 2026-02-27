@@ -1,0 +1,61 @@
+FDA FORM 3500A - INDIVIDUAL CASE SAFETY REPORT (ICSR)
+
+1. PATIENT INFORMATION
+   1.1 Patient Identifier: Multiple patients (see case series below)
+   1.2 Age Range: 21-83 years
+   1.3 Sex: Male and Female
+   1.4 Weight: Not reported
+
+2. ADVERSE EVENT OR PRODUCT PROBLEM
+   2.1 Adverse Event: Ventricular tachycardia
+   2.2 Date of Event: Multiple occurrences (February 2026)
+   2.3 Date of This Report: 2026-02-26
+   2.4 Describe Event: A cluster of 12 cases of ventricular tachycardia was identified in patients receiving CARDIVEX. Events ranged from non-serious to serious/life-threatening. Patients presented with sustained ventricular tachycardia following administration of the suspect drug.
+   2.5 Outcomes Attributed to Adverse Event:
+       [X] Life-threatening (subset of cases)
+       [X] Required Intervention to Prevent Permanent Impairment
+   2.6 Relevant Tests/Laboratory Data: Not available
+   2.7 Other Relevant History: Cardiac history not uniformly documented
+
+3. SUSPECT MEDICATION(S)
+   3.1 Name: CARDIVEX
+   3.2 Dose, Frequency & Route: Not specified in available data
+   3.3 Therapy Dates: Not specified
+   3.4 Diagnosis for Use: Not specified
+   3.5 Event Abated After Use Stopped or Dose Reduced: Not uniformly documented
+   3.6 Lot Number: Not available
+   3.7 Expiration Date: Not available
+   3.8 Event Reappeared After Reintroduction: Not documented
+   3.9 NDC Number: Not available
+
+4. SUSPECT MEDICAL DEVICE: Not applicable
+
+5. INITIAL REPORTER
+   5.1 Reporter Type: Healthcare Professional / Consumer (mixed)
+   5.2 Health Professional: Yes
+   5.3 Occupation: Various
+   5.4 Initial Reporter Also Sent Report to FDA: Unknown
+
+6. CASE SERIES SUMMARY
+   Signal ID: SIG-F68FC22E18
+   Total Cases: 12
+   Serious Cases: 12 (100%)
+   Proportional Reporting Ratio (PRR): 12.00
+   Geographic Distribution: US, CA, DE, FR, GB, JP, KR, AU, BR, IN
+
+   Representative Case IDs:
+   - SYNTH-2DD48CDC1C95 (68F, JP, serious)
+   - SYNTH-373E66DF9724 (21M, IN, serious)
+   - SYNTH-A620C1F4AB23 (26F, FR, serious)
+   - SYNTH-0D15D608BA6C (60F, AU, serious)
+   - SYNTH-0E07BAB48090 (26M, AU, serious)
+   - SYNTH-13A574344304 (68F, IN, serious/life-threatening)
+   - SYNTH-6F813B4C721F (31M, FR, serious)
+   - SYNTH-69738EBD6E47 (41F, AU, serious)
+   - SYNTH-ABFA808ED8CE (62M, GB, serious)
+   - SYNTH-F61CF6F33E36 (58M, CA, serious)
+   - SYNTH-D45A4247E9D7 (47M, GB, serious)
+   - SYNTH-02D0045CBED1 (78F, IN, serious/life-threatening)
+
+7. NARRATIVE SUMMARY
+   A safety signal was detected for CARDIVEX associated with ventricular tachycardia. Twelve cases have been identified with a PRR of 12.00, indicating a statistically significant disproportionality. The affected patient population spans a wide age range (21-83 years) with representation of both sexes. Cases were reported from multiple geographic regions, suggesting the signal is not isolated to a specific population or region. Several cases were classified as serious and life-threatening, warranting immediate regulatory attention and potential label update consideration.

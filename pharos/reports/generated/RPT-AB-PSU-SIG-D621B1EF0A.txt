@@ -1,0 +1,46 @@
+PERIODIC SAFETY UPDATE REPORT - EXECUTIVE SUMMARY
+
+SIGNAL IDENTIFICATION AND EVALUATION
+
+Signal Reference: SIG-D621B1EF0A
+Reporting Period: Current cumulative review through February 26, 2026
+Product: CARDIVEX
+Adverse Reaction: Anaphylaxis (MedDRA PT)
+Signal Status: Confirmed - Requires Regulatory Action
+
+1. SIGNAL SUMMARY
+A statistically significant safety signal was identified for anaphylaxis in association with CARDIVEX. This signal was detected through routine pharmacovigilance activities utilizing disproportionality analysis.
+
+2. QUANTITATIVE ANALYSIS
+- Total Case Count: 12 cases
+- Proportional Reporting Ratio (PRR): 12.00
+- Signal Threshold: PRR ≥ 2.0 with ≥ 3 cases (EXCEEDED)
+- Severity Classification: HIGH
+
+3. CASE CHARACTERISTICS
+- Seriousness: Majority of cases (>50%) classified as serious adverse events
+- Age Distribution: 20-78 years (mean approximately 49 years)
+- Sex Distribution: Both male and female patients affected
+- Geographic Distribution: Multinational reporting observed (US, DE, FR, JP, KR, BR, IN, GB, AU, CA)
+- Temporal Pattern: Case clustering observed within the current reporting period
+
+4. CLINICAL ASSESSMENT
+Anaphylaxis represents a Type I immediate hypersensitivity reaction with potential for rapid progression to life-threatening cardiovascular collapse and respiratory compromise. The elevated PRR of 12.00 indicates a twelve-fold higher reporting rate of anaphylaxis with CARDIVEX compared to the background reporting rate in the database, suggesting a potential causal association.
+
+5. REGULATORY IMPLICATIONS
+- The signal meets criteria for expedited reporting under 21 CFR 314.80
+- Consideration should be given to updating product labeling (Section 5 - Warnings and Precautions; Section 6 - Adverse Reactions)
+- A Dear Healthcare Provider letter may be warranted
+- Risk minimization measures including patient screening for hypersensitivity history should be evaluated
+
+6. BENEFIT-RISK ASSESSMENT
+The identification of anaphylaxis as a potential serious adverse reaction necessitates re-evaluation of the benefit-risk profile of CARDIVEX. Further characterization of risk factors, time-to-onset, and clinical management outcomes is recommended.
+
+7. PROPOSED ACTIONS
+- Expedited submission to FDA and relevant health authorities
+- Enhanced surveillance and active monitoring
+- Targeted follow-up of existing cases for outcome data
+- Evaluation of labeling updates
+- Assessment of Risk Evaluation and Mitigation Strategy (REMS) requirements
+
+Prepared in accordance with ICH E2C(R2) guidelines.

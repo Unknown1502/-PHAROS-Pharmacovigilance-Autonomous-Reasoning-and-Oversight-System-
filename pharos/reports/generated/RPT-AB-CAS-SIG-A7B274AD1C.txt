@@ -1,0 +1,49 @@
+CLINICAL CASE NARRATIVE
+Safety Signal: CARDIVEX and Acute Myocardial Infarction
+Signal ID: SIG-A7B274AD1C
+
+OVERVIEW
+
+A safety signal has been identified associating CARDIVEX with acute myocardial infarction. This narrative summarizes the clinical findings from the case series to support regulatory review and clinical decision-making.
+
+SIGNAL CHARACTERISTICS
+
+The signal was detected through routine pharmacovigilance disproportionality analysis. A Proportional Reporting Ratio (PRR) of 11.00 was calculated, substantially exceeding the threshold of 2.0 typically used to identify potential safety signals. The signal has been classified as HIGH severity based on the serious nature of the adverse event and the strength of the statistical association.
+
+CASE SERIES DESCRIPTION
+
+A total of 11 cases met the signal threshold criteria, with an expanded review identifying 30 cases of acute myocardial infarction reported in association with CARDIVEX use. Cases were reported between February 7, 2026, and February 25, 2026.
+
+Patient Demographics:
+Patients ranged in age from 18 to 82 years, with cases distributed across all adult age groups. Both male and female patients were affected, with no apparent sex predominance observed. The occurrence of acute myocardial infarction in younger patients (ages 18, 27, 28, 30, 31, 33, 34, and 35 years) is particularly notable, as this population would not typically be expected to experience such events at baseline rates.
+
+Geographic Distribution:
+Cases were reported from multiple countries across diverse geographic regions, including the United States, Japan, Canada, Germany, Brazil, South Korea, Australia, United Kingdom, France, and India. This global distribution suggests the signal is not attributable to region-specific factors such as manufacturing lot variations or regional prescribing practices.
+
+Seriousness Assessment:
+Of the cases reviewed, 14 were classified as serious adverse events. Multiple cases were specifically identified as life-threatening. Given that acute myocardial infarction inherently requires urgent medical intervention and hospitalization, all cases should be considered medically significant.
+
+REPRESENTATIVE CASES
+
+Case 1 (SYNTH-F45822CA3B70): A 35-year-old female patient in Canada presented with acute myocardial infarction following administration of CARDIVEX. The event was classified as serious and life-threatening.
+
+Case 2 (SYNTH-2EC3C07C1216): A 55-year-old male patient in India presented with acute myocardial infarction following administration of CARDIVEX. The event was classified as serious and life-threatening.
+
+Case 3 (SYNTH-4B02E6EA1484): A 44-year-old male patient in the United States presented with acute myocardial infarction following administration of CARDIVEX. The event was classified as serious.
+
+Case 4 (SYNTH-F3F501F53401): An 18-year-old female patient in France presented with acute myocardial infarction following administration of CARDIVEX. The event was classified as serious. The young age of this patient is particularly concerning.
+
+Case 5 (SYNTH-0E933456AA22): An 82-year-old male patient in Germany presented with acute myocardial infarction following administration of CARDIVEX. The event was classified as serious.
+
+CLINICAL ASSESSMENT
+
+The temporal association between CARDIVEX administration and the onset of acute myocardial infarction across multiple independent cases supports a potential causal relationship. The biological plausibility of this association should be evaluated in the context of CARDIVEX's mechanism of action and known pharmacological effects on the cardiovascular system.
+
+The occurrence of events in younger patients without typical cardiovascular risk factors raises concern for a direct drug-induced mechanism rather than exacerbation of underlying disease. Further investigation into dose-response relationships, duration of therapy prior to event onset, and concomitant medications is warranted.
+
+CONCLUSIONS
+
+The case series demonstrates a consistent pattern of acute myocardial infarction events temporally associated with CARDIVEX use. The high PRR value, global distribution, occurrence across age groups, and serious/life-threatening nature of events collectively support the validity of this safety signal. Healthcare providers should be informed of this potential risk, and patients receiving CARDIVEX should be monitored for signs and symptoms of cardiovascular events. Regulatory review and potential labeling updates are recommended.
+
+Report Date: February 26, 2026
+Compliance Reference: 21 CFR Part 314; ICH E2B(R3)

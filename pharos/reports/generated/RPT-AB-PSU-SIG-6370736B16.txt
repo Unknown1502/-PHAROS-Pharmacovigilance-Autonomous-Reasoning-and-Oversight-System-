@@ -1,0 +1,47 @@
+PERIODIC SAFETY UPDATE REPORT (PSUR)
+EXECUTIVE SUMMARY - SAFETY SIGNAL EVALUATION
+
+Product: CARDIVEX
+Reporting Period: February 2026
+Signal ID: SIG-6370736B16
+Date of Report: 2026-02-26
+
+1. SIGNAL IDENTIFICATION
+   1.1 Adverse Reaction: Severe hypotension
+   1.2 Signal Source: Spontaneous reporting database analysis
+   1.3 Detection Method: Disproportionality analysis (PRR)
+   1.4 Signal Status: Confirmed - Under Evaluation
+   1.5 Severity Classification: HIGH
+
+2. STATISTICAL SUMMARY
+   2.1 Total Case Count: 10 cases
+   2.2 Proportional Reporting Ratio (PRR): 10.00
+   2.3 PRR Interpretation: The PRR of 10.00 exceeds the threshold of 2.0, indicating that severe hypotension is reported 10 times more frequently with CARDIVEX than expected based on background reporting rates.
+   2.4 Serious Cases: 10 of 30 retrieved reports (33.3%) classified as serious
+   2.5 Reporting Period: 2026-02-11 to 2026-02-26 (16 days)
+
+3. DEMOGRAPHIC ANALYSIS
+   3.1 Age Range: 18-85 years (mean approximately 47 years)
+   3.2 Sex Distribution: Both male and female patients affected
+   3.3 Geographic Distribution: Reports received from multiple regions including Republic of Korea, India, Germany, Canada, Brazil, France, Japan, Australia, United States, and United Kingdom
+
+4. CASE CHARACTERISTICS
+   4.1 Time to Onset: Variable; temporal association with CARDIVEX administration noted
+   4.2 Outcome: Mixed; majority non-serious with subset requiring medical intervention
+   4.3 Dechallenge/Rechallenge: Data insufficient for assessment
+
+5. REGULATORY IMPLICATIONS
+   5.1 The elevated PRR of 10.00 constitutes a validated safety signal per ICH E2E guidelines.
+   5.2 The HIGH severity classification necessitates expedited regulatory notification.
+   5.3 Consideration should be given to updating the CARDIVEX product labeling to include severe hypotension as a potential adverse reaction.
+   5.4 Healthcare provider communications may be warranted to ensure appropriate monitoring of blood pressure in patients receiving CARDIVEX.
+
+6. RECOMMENDED ACTIONS
+   - Continue enhanced surveillance and case collection
+   - Conduct cumulative review of all hypotension-related events
+   - Evaluate potential risk factors and patient subpopulations
+   - Assess need for Risk Evaluation and Mitigation Strategy (REMS)
+   - Submit expedited safety report to FDA per 21 CFR 314.80
+
+7. CONCLUSION
+A statistically significant safety signal has been identified for severe hypotension associated with CARDIVEX use. The PRR of 10.00 and case count of 10 within a 16-day period, combined with the HIGH severity classification, warrant immediate regulatory attention and potential label modification.

@@ -1,0 +1,32 @@
+CASE NARRATIVE - CARDIVEX AND VENTRICULAR TACHYCARDIA
+
+Signal Reference: SIG-F68FC22E18
+Date Prepared: 2026-02-26
+
+OVERVIEW
+
+A safety signal involving ventricular tachycardia has been identified in patients treated with CARDIVEX. To date, 12 cases have been reported to pharmacovigilance databases, all classified as serious adverse events. The proportional reporting ratio (PRR) of 12.00 indicates a strong statistical association between CARDIVEX exposure and the development of ventricular tachycardia.
+
+CASE CHARACTERISTICS
+
+The affected patient population demonstrates considerable heterogeneity in age, ranging from 21 to 83 years, with both male and female patients represented. Cases have been reported from diverse geographic regions including North America (United States, Canada), Europe (Germany, France, United Kingdom), Asia-Pacific (Japan, South Korea, Australia, India), and South America (Brazil). This global distribution suggests the signal is not attributable to regional prescribing practices or population-specific factors.
+
+REPRESENTATIVE CASES
+
+Case SYNTH-13A574344304: A 68-year-old female patient from India presented with ventricular tachycardia following administration of CARDIVEX. The event was classified as serious and life-threatening.
+
+Case SYNTH-02D0045CBED1: A 78-year-old female patient from India experienced ventricular tachycardia after receiving CARDIVEX. This event was also classified as serious and life-threatening, representing one of the most severe cases in the series.
+
+Case SYNTH-373E66DF9724: A 21-year-old male patient from India developed serious ventricular tachycardia following CARDIVEX administration, demonstrating that younger patients without typical cardiac risk factors may also be affected.
+
+Case SYNTH-ABFA808ED8CE: A 62-year-old male patient from the United Kingdom experienced serious ventricular tachycardia temporally associated with CARDIVEX use.
+
+CLINICAL SIGNIFICANCE
+
+Ventricular tachycardia is a potentially life-threatening cardiac arrhythmia characterized by rapid, abnormal heart rhythms originating in the ventricles. If sustained, ventricular tachycardia may lead to hemodynamic compromise, syncope, or degeneration into ventricular fibrillation and sudden cardiac death. The identification of this signal in association with CARDIVEX is of significant clinical concern.
+
+The consistency of the clinical presentation across multiple independent cases, the temporal relationship between drug exposure and event onset, and the statistical strength of the signal (PRR = 12.00) collectively support a potential causal relationship between CARDIVEX and ventricular tachycardia.
+
+CONCLUSION
+
+The accumulated evidence supports a validated safety signal for ventricular tachycardia associated with CARDIVEX. Healthcare providers should be aware of this potential risk and monitor patients for signs and symptoms of cardiac arrhythmia during treatment. Patients experiencing palpitations, dizziness, syncope, or chest discomfort should seek immediate medical evaluation. Further investigation and regulatory action are warranted to characterize this risk and implement appropriate risk minimization strategies.

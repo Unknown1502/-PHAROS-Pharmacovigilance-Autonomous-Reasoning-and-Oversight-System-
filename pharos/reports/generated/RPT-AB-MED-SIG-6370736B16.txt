@@ -1,0 +1,38 @@
+FDA FORM 3500A - MEDWATCH
+INDIVIDUAL CASE SAFETY REPORT (ICSR)
+
+1. PATIENT INFORMATION
+   1.1 Patient Identifier: SYNTH-38EAFA71990C
+   1.2 Age: 36 years
+   1.3 Sex: Male
+   1.4 Weight: Not reported
+
+2. ADVERSE EVENT OR PRODUCT PROBLEM
+   2.1 Adverse Event: Severe hypotension
+   2.2 Date of Event: 2026-02-26
+   2.3 Date of Report: 2026-02-26
+   2.4 Outcomes Attributed to Adverse Event: Serious - Required Intervention
+   2.5 Event Abated After Use Stopped or Dose Reduced: Not reported
+   2.6 Event Reappeared After Reintroduction: Not reported
+
+3. SUSPECT MEDICATION(S)
+   3.1 Name: CARDIVEX
+   3.2 Dose, Frequency & Route: Not reported
+   3.3 Therapy Dates: Not reported
+   3.4 Diagnosis for Use: Cardiovascular indication (presumed)
+   3.5 Event Abated After Use Stopped: Not reported
+
+4. SUSPECT MEDICAL DEVICE: N/A
+
+5. OTHER (CONCOMITANT) MEDICAL PRODUCTS: Not reported
+
+6. REPORTER INFORMATION
+   6.1 Reporter Type: Healthcare Professional
+   6.2 Country: Republic of Korea (KR)
+
+7. NARRATIVE
+This report concerns a 36-year-old male patient who experienced severe hypotension following administration of CARDIVEX. The event was classified as serious. The temporal relationship between CARDIVEX administration and the onset of severe hypotension suggests a possible causal association. The patient's outcome and any interventions undertaken were not specified in the initial report. This case is part of a larger signal (SIG-6370736B16) comprising 10 cases with a Proportional Reporting Ratio (PRR) of 10.00, indicating statistically significant disproportionality warranting further evaluation.
+
+8. FOR FDA USE ONLY
+   MedWatch Report Number: [To be assigned]
+   Signal Reference: SIG-6370736B16

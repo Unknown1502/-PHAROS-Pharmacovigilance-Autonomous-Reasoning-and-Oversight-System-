@@ -1,0 +1,104 @@
+{
+  "version": "8.17.0",
+  "objects": [
+    {
+      "id": "pharos-main-dashboard",
+      "type": "dashboard",
+      "attributes": {
+        "title": "PHAROS — Drug Safety Signal Dashboard",
+        "description": "Real-time pharmacovigilance monitoring: adverse event volumes, PRR scores, geographic clusters, and escalation activity.",
+        "panelsJSON": "[{\"version\":\"8.17.0\",\"type\":\"lens\",\"gridData\":{\"x\":0,\"y\":0,\"w\":24,\"h\":15},\"panelConfig\":{\"title\":\"Adverse Event Reports Over Time\",\"description\":\"Daily report ingestion volume by drug name\"}},{\"version\":\"8.17.0\",\"type\":\"maps\",\"gridData\":{\"x\":24,\"y\":0,\"w\":24,\"h\":15},\"panelConfig\":{\"title\":\"Geographic Distribution — Adverse Events\",\"description\":\"Geo heatmap of adverse event report origins\"}},{\"version\":\"8.17.0\",\"type\":\"lens\",\"gridData\":{\"x\":0,\"y\":15,\"w\":16,\"h\":12},\"panelConfig\":{\"title\":\"Top PRR Signals\",\"description\":\"Current signals ranked by PRR score\"}},{\"version\":\"8.17.0\",\"type\":\"lens\",\"gridData\":{\"x\":16,\"y\":15,\"w\":16,\"h\":12},\"panelConfig\":{\"title\":\"Signal Severity Distribution\",\"description\":\"CRITICAL / HIGH / MONITORING breakdown\"}},{\"version\":\"8.17.0\",\"type\":\"lens\",\"gridData\":{\"x\":32,\"y\":15,\"w\":16,\"h\":12},\"panelConfig\":{\"title\":\"Agent Action Audit Log\",\"description\":\"Recent actions by SENTINEL, ANALYST, SCRIBE, HERALD\"}},{\"version\":\"8.17.0\",\"type\":\"lens\",\"gridData\":{\"x\":0,\"y\":27,\"w\":48,\"h\":10},\"panelConfig\":{\"title\":\"Weekly Report Volume — Temporal Cluster Detection\",\"description\":\"Weekly BUCKET aggregation identifying temporal spikes\"}}]",
+        "timeRestore": true,
+        "timeTo": "now",
+        "timeFrom": "now-90d",
+        "refreshInterval": {
+          "pause": false,
+          "value": 30000
+        },
+        "kibanaSavedObjectMeta": {
+          "searchSourceJSON": "{\"query\":{\"query\":\"\",\"language\":\"kuery\"},\"filter\":[]}"
+        }
+      }
+    },
+    {
+      "id": "pharos-signal-index-pattern",
+      "type": "index-pattern",
+      "attributes": {
+        "title": "pharos-signals",
+        "timeFieldName": "detected_at"
+      }
+    },
+    {
+      "id": "pharos-events-index-pattern",
+      "type": "index-pattern",
+      "attributes": {
+        "title": "pharos-adverse-events",
+        "timeFieldName": "report_date"
+      }
+    },
+    {
+      "id": "pharos-audit-index-pattern",
+      "type": "index-pattern",
+      "attributes": {
+        "title": "pharos-audit-log",
+        "timeFieldName": "timestamp"
+      }
+    },
+    {
+      "id": "pharos-geo-heatmap",
+      "type": "map",
+      "attributes": {
+        "title": "PHAROS — Adverse Event Geographic Heatmap",
+        "layerListJSON": "[{\"id\":\"geo_heatmap\",\"type\":\"heatmap\",\"sourceDescriptor\":{\"type\":\"ES_SEARCH\",\"id\":\"pharos_geo_source\",\"indexPatternId\":\"pharos-events-index-pattern\",\"geoField\":\"geo.location\",\"requestType\":\"search\"},\"style\":{\"type\":\"HEATMAP\",\"colorRampName\":\"Red to Blue\",\"minZoom\":0,\"maxZoom\":24}}]",
+        "mapStateJSON": "{\"zoom\":2,\"center\":{\"lon\":20,\"lat\":30},\"timeFilters\":{\"from\":\"now-90d\",\"to\":\"now\"},\"refreshConfig\":{\"isPaused\":false,\"interval\":10000}}"
+      }
+    },
+    {
+      "id": "pharos-prr-lens",
+      "type": "lens",
+      "attributes": {
+        "title": "PHAROS — PRR Score by Drug and Reaction",
+        "state": {
+          "datasourceStates": {
+            "indexpattern": {
+              "layers": {
+                "prr_layer": {
+                  "indexPatternId": "pharos-signal-index-pattern",
+                  "columns": {
+                    "drug_col": {
+                      "label": "Drug Name",
+                      "dataType": "string",
+                      "operationType": "terms",
+                      "sourceField": "drug_name",
+                      "params": { "size": 10, "orderBy": { "type": "column", "columnId": "prr_col" } }
+                    },
+                    "prr_col": {
+                      "label": "PRR Score",
+                      "dataType": "number",
+                      "operationType": "max",
+                      "sourceField": "prr_score"
+                    },
+                    "severity_col": {
+                      "label": "Severity",
+                      "dataType": "string",
+                      "operationType": "terms",
+                      "sourceField": "severity",
+                      "params": { "size": 4 }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "visualization": {
+            "layerId": "prr_layer",
+            "layerType": "data",
+            "chartType": "bar_vertical",
+            "xAccessor": "drug_col",
+            "yLeftExtent": { "mode": "full" }
+          }
+        }
+      }
+    }
+  ]
+}

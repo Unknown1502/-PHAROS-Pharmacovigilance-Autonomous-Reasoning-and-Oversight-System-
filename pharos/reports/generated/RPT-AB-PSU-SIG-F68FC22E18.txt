@@ -1,0 +1,70 @@
+PERIODIC SAFETY UPDATE REPORT - EXECUTIVE SUMMARY
+
+Signal Reference: SIG-F68FC22E18
+Reporting Period: February 2026
+Date of Report: 2026-02-26
+Product: CARDIVEX
+
+1. SIGNAL IDENTIFICATION
+
+1.1 Signal Description
+A validated safety signal has been identified for ventricular tachycardia in patients receiving CARDIVEX. This signal was detected through routine pharmacovigilance disproportionality analysis.
+
+1.2 Signal Classification
+- Signal Status: Validated
+- Severity: HIGH
+- Signal Strength: Strong (PRR = 12.00)
+
+2. CASE SUMMARY
+
+2.1 Case Count and Characteristics
+- Total Cases: 12
+- Serious Cases: 12 (100%)
+- Life-threatening Cases: ≥2 confirmed
+- Fatal Cases: 0 reported
+
+2.2 Patient Demographics
+- Age Range: 21-83 years
+- Mean Age: Approximately 52 years
+- Sex Distribution: Male and Female (approximately equal representation)
+
+2.3 Geographic Distribution
+Cases were reported from 10 countries across multiple regions:
+- North America: United States, Canada
+- Europe: Germany, France, United Kingdom
+- Asia-Pacific: Japan, South Korea, Australia, India
+- South America: Brazil
+
+3. STATISTICAL ANALYSIS
+
+3.1 Disproportionality Analysis
+- Proportional Reporting Ratio (PRR): 12.00
+- Interpretation: The PRR of 12.00 indicates that ventricular tachycardia is reported 12 times more frequently with CARDIVEX than expected based on background reporting rates. This exceeds the threshold of concern (PRR ≥ 2.0) and represents a strong statistical signal.
+
+3.2 Signal Threshold Assessment
+- PRR > 2.0: YES
+- Case Count ≥ 3: YES (n=12)
+- Chi-square ≥ 4.0: Presumed YES based on case volume and PRR
+
+4. CLINICAL ASSESSMENT
+
+4.1 Medical Plausibility
+Ventricular tachycardia is a potentially life-threatening cardiac arrhythmia. The association with CARDIVEX is biologically plausible given the drug's cardiovascular mechanism of action. The temporal relationship between drug administration and event onset supports a causal association.
+
+4.2 Case Quality
+Cases were reported by healthcare professionals and consumers from multiple independent sources. The consistency of the clinical presentation across cases strengthens the signal validity.
+
+5. REGULATORY IMPLICATIONS
+
+5.1 Recommended Actions
+- Immediate: Enhanced monitoring and expedited reporting of new cases
+- Short-term: Benefit-risk assessment review
+- Medium-term: Consideration of labeling update to include ventricular tachycardia as a potential adverse reaction
+- Long-term: Evaluation of risk minimization measures
+
+5.2 Labeling Considerations
+Based on the signal strength and clinical severity, it is recommended that ventricular tachycardia be added to the Warnings and Precautions section of the product labeling.
+
+6. CONCLUSION
+
+A validated safety signal for ventricular tachycardia associated with CARDIVEX has been identified. The signal is characterized by a high PRR (12.00), 12 serious cases, and global distribution. The clinical severity of ventricular tachycardia and the strength of the statistical signal warrant expedited regulatory review and consideration of risk communication measures.

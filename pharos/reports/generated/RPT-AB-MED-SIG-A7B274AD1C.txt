@@ -1,0 +1,63 @@
+FDA FORM 3500A - INDIVIDUAL CASE SAFETY REPORT (ICSR)
+
+1. PATIENT INFORMATION
+   1.1 Patient Identifier: Multiple patients (see case series below)
+   1.2 Age Range: 18-82 years
+   1.3 Sex: Male and Female
+   1.4 Weight: Not reported
+
+2. ADVERSE EVENT OR PRODUCT PROBLEM
+   2.1 Adverse Event: Acute myocardial infarction
+   2.2 MedDRA Preferred Term: Acute myocardial infarction
+   2.3 Date of Event Onset: February 7, 2026 - February 25, 2026 (case series)
+   2.4 Event Abated After Use Stopped or Dose Reduced: Under investigation
+   2.5 Event Reappeared After Reintroduction: Not applicable
+   2.6 Outcomes Attributed to Adverse Event:
+       [X] Life-threatening
+       [X] Hospitalization - initial or prolonged
+       [X] Other serious (important medical events)
+   2.7 Relevant Tests/Laboratory Data: Not provided
+
+3. SUSPECT MEDICATION(S)
+   3.1 Name: CARDIVEX
+   3.2 Dose, Frequency & Route of Administration: Not specified
+   3.3 Therapy Dates: Not specified
+   3.4 Diagnosis for Use: Not specified
+   3.5 Event Abated After Use Stopped: Under evaluation
+   3.6 Lot Number: Not available
+   3.7 Expiration Date: Not available
+   3.8 NDC Number: Not available
+
+4. SUSPECT MEDICAL DEVICE: Not applicable
+
+5. INITIAL REPORTER INFORMATION
+   5.1 Reporter Type: Healthcare Professional/Consumer
+   5.2 Health Professional: Yes
+   5.3 Occupation: Various
+   5.4 Initial Reporter Also Sent Report to FDA: Unknown
+
+6. CASE SERIES SUMMARY (Signal ID: SIG-A7B274AD1C)
+   Total Cases: 11 (signal threshold)
+   Serious Cases: 14 identified in expanded dataset
+   Geographic Distribution: US, JP, CA, DE, BR, KR, AU, GB, FR, IN
+   Proportional Reporting Ratio (PRR): 11.00
+   Signal Severity Classification: HIGH
+
+7. REPRESENTATIVE CASE IDENTIFIERS:
+   - SYNTH-58730FB54A9B (43F, JP, Serious)
+   - SYNTH-F45822CA3B70 (35F, CA, Serious/Life-threatening)
+   - SYNTH-4B02E6EA1484 (44M, US, Serious)
+   - SYNTH-7D4881141067 (63M, US, Serious)
+   - SYNTH-A9C3AB0CAD2E (48F, JP, Serious)
+   - SYNTH-F3F501F53401 (18F, FR, Serious)
+   - SYNTH-B20388A5119C (41F, BR, Serious)
+   - SYNTH-9738FDAC6A10 (30F, BR, Serious)
+   - SYNTH-0E933456AA22 (82M, DE, Serious)
+   - SYNTH-7C7021245717 (66F, US, Serious)
+   - SYNTH-2EC3C07C1216 (55M, IN, Serious/Life-threatening)
+
+8. NARRATIVE SUMMARY:
+   A safety signal has been identified for CARDIVEX associated with acute myocardial infarction. The signal comprises 11 cases meeting threshold criteria with a PRR of 11.00, indicating a statistically significant disproportionality. Cases span multiple geographic regions and affect patients across a wide age range (18-82 years) of both sexes. Multiple cases were classified as serious, including life-threatening events. Temporal association between CARDIVEX administration and onset of acute myocardial infarction was observed across the case series. Further investigation and regulatory action may be warranted.
+
+Date of Report: February 26, 2026
+Report Type: 15-Day Alert Report (Serious, Unexpected)

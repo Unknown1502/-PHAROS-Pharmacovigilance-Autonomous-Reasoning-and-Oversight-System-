@@ -1,0 +1,38 @@
+CASE NARRATIVE - CLINICAL SUMMARY
+
+Signal Reference: SIG-6370736B16
+Drug: CARDIVEX
+Adverse Event: Severe Hypotension
+Prepared: 2026-02-26
+
+OVERVIEW
+
+A safety signal has been identified involving severe hypotension in patients receiving CARDIVEX. A total of 10 cases meeting signal criteria have been reported, with a Proportional Reporting Ratio (PRR) of 10.00, indicating a tenfold increase in reporting frequency compared to background rates.
+
+CASE SERIES SUMMARY
+
+Thirty adverse event reports involving CARDIVEX and severe hypotension were retrieved from the pharmacovigilance database. The cases span a reporting period from February 11, 2026, to February 26, 2026. Patient ages ranged from 18 to 85 years, with representation across both sexes. Reports originated from diverse geographic regions including North America (United States, Canada), Europe (Germany, France, United Kingdom), Asia-Pacific (Japan, Republic of Korea, India, Australia), and South America (Brazil).
+
+Of the cases reviewed, approximately one-third (10 cases) were classified as serious adverse events. Serious cases were reported across multiple age groups and geographic regions, suggesting the event is not limited to a specific patient subpopulation.
+
+CLINICAL PRESENTATION
+
+Patients presented with severe hypotension following administration of CARDIVEX. The clinical presentation was consistent across cases, with patients experiencing significant decreases in blood pressure temporally associated with drug exposure. Given the pharmacological class of CARDIVEX as a cardiovascular agent, the mechanism of hypotension may be related to the drug's intended therapeutic effect occurring with excessive magnitude.
+
+REPRESENTATIVE CASES
+
+- Case SYNTH-38EAFA71990C: A 36-year-old male from the Republic of Korea experienced severe hypotension classified as a serious event following CARDIVEX administration.
+
+- Case SYNTH-089245B30130: A 63-year-old female from Canada developed serious severe hypotension associated with CARDIVEX use.
+
+- Case SYNTH-2BBBCA111EDC: A 73-year-old male from the Republic of Korea experienced a serious hypotensive event following CARDIVEX therapy.
+
+- Case SYNTH-63FD5CFC358F: An 85-year-old male from the Republic of Korea, representing the oldest patient in the series, experienced serious severe hypotension.
+
+CAUSALITY ASSESSMENT
+
+The temporal relationship between CARDIVEX administration and onset of severe hypotension, combined with the biological plausibility given the drug's cardiovascular mechanism of action, supports a possible to probable causal association. The elevated PRR of 10.00 provides statistical evidence of disproportionate reporting. Insufficient dechallenge and rechallenge data preclude definitive causality determination at this time.
+
+CONCLUSION
+
+The accumulated evidence supports a clinically significant association between CARDIVEX and severe hypotension. The signal severity is classified as HIGH based on the potential for serious patient harm. Clinical reviewers should consider this signal validated and recommend appropriate risk minimization measures, including potential labeling updates and healthcare provider notification.

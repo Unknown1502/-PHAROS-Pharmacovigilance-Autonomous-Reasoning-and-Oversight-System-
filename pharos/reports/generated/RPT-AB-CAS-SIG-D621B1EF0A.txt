@@ -1,0 +1,32 @@
+CASE NARRATIVE - CARDIVEX-ASSOCIATED ANAPHYLAXIS
+
+Signal Reference: SIG-D621B1EF0A
+Date of Narrative: February 26, 2026
+
+OVERVIEW
+
+This narrative summarizes a series of 12 cases of anaphylaxis reported in association with CARDIVEX, a cardiovascular therapeutic agent. The signal was identified through routine pharmacovigilance monitoring and is classified as HIGH severity based on the nature of the adverse reaction and statistical measures.
+
+CLINICAL PRESENTATION
+
+Patients across multiple geographic regions presented with anaphylaxis following administration of CARDIVEX. Anaphylaxis is characterized by rapid onset of multisystem involvement, typically including cutaneous manifestations (urticaria, angioedema), respiratory compromise (bronchospasm, laryngeal edema), cardiovascular instability (hypotension, tachycardia), and gastrointestinal symptoms. The majority of reported cases were classified as serious, indicating outcomes such as life-threatening events or requirement for medical intervention.
+
+PATIENT DEMOGRAPHICS
+
+The affected patient population demonstrated heterogeneity in age and sex distribution. Ages ranged from 20 to 78 years, with both male and female patients represented. Cases were reported from ten countries spanning North America (US, CA), Europe (DE, FR, GB), Asia (JP, KR, IN), South America (BR), and Oceania (AU), indicating no apparent geographic restriction to the signal.
+
+TEMPORAL RELATIONSHIP
+
+Cases were reported over a concentrated period in February 2026, with the most recent case dated February 26, 2026. The temporal clustering of reports warrants attention, though it may reflect enhanced detection rather than a true increase in incidence.
+
+STATISTICAL EVIDENCE
+
+The Proportional Reporting Ratio (PRR) of 12.00 substantially exceeds the threshold of 2.0 typically used for signal detection, indicating that anaphylaxis is reported twelve times more frequently with CARDIVEX than would be expected based on background rates. This disproportionality, combined with the case count of 12 and the serious nature of anaphylaxis, supports a potential causal relationship.
+
+CLINICAL SIGNIFICANCE
+
+Anaphylaxis is a medical emergency requiring immediate recognition and treatment with epinephrine. The identification of this signal has implications for prescribing practices, patient counseling, and clinical monitoring. Healthcare providers should be aware of this potential risk and ensure appropriate emergency preparedness when initiating CARDIVEX therapy.
+
+CONCLUSION
+
+The cumulative evidence supports a safety signal for anaphylaxis associated with CARDIVEX. Further investigation is warranted to characterize predisposing factors, time-to-onset, and clinical outcomes. Regulatory notification and consideration of risk communication measures are recommended.

@@ -1,0 +1,51 @@
+FDA FORM 3500A - INDIVIDUAL CASE SAFETY REPORT (ICSR)
+
+SECTION A: PATIENT INFORMATION
+1. Patient Identifier: Multiple patients (see case series below)
+2. Age Range: 20-78 years
+3. Sex: Male and Female
+4. Weight: Not reported
+
+SECTION B: ADVERSE EVENT OR PRODUCT PROBLEM
+1. Adverse Event: Anaphylaxis
+2. Date of Event: Multiple events reported between February 7, 2026 and February 26, 2026
+3. Date of This Report: February 26, 2026
+4. Describe Event: A cluster of anaphylactic reactions was reported in association with CARDIVEX administration. Patients presented with acute systemic hypersensitivity reactions consistent with anaphylaxis. Of the 12 cases comprising this signal, the majority were classified as serious adverse events requiring medical intervention.
+5. Outcomes Attributed to Adverse Event:
+   [X] Serious (Life-Threatening)
+   [X] Required Intervention to Prevent Permanent Impairment/Damage
+   [ ] Death
+   [ ] Hospitalization - Initial or Prolonged (data pending)
+6. Relevant Tests/Laboratory Data: Not available
+7. Other Relevant History: Cases reported across multiple geographic regions including US, DE, FR, JP, KR, BR, IN, GB, AU, and CA.
+
+SECTION C: SUSPECT PRODUCT(S)
+1. Name: CARDIVEX
+2. Dose, Frequency & Route: Not specified in available reports
+3. Therapy Dates: Variable
+4. Diagnosis for Use: Cardiovascular indication (presumed)
+5. Event Abated After Use Stopped or Dose Reduced: Data pending
+6. Lot Number: Not available
+7. Expiration Date: Not available
+8. NDC Number: Not available
+9. Event Reappeared After Reintroduction: Data pending
+
+SECTION D: SUSPECT MEDICAL DEVICE (Not Applicable)
+
+SECTION E: INITIAL REPORTER
+Reporter Type: Spontaneous post-marketing surveillance
+Signal Reference: SIG-D621B1EF0A
+
+REPRESENTATIVE CASE IDENTIFIERS:
+- SYNTH-2727CA405CB2 (Female, 22 years, DE, Serious)
+- SYNTH-92BEC641E069 (Male, 60 years, DE, Serious)
+- SYNTH-A32C49AA8E72 (Male, 70 years, JP, Serious)
+- SYNTH-8B27457AC0B9 (Male, 62 years, US, Serious)
+- SYNTH-C1E8B46557F6 (Female, 45 years, FR, Serious)
+- SYNTH-B2BA1E77CF45 (Male, 45 years, US, Serious)
+- SYNTH-5B3A47D65D42 (Male, 70 years, BR, Serious)
+- SYNTH-210EDAB7CA22 (Male, 50 years, CA, Serious)
+- SYNTH-9924DFE54926 (Female, 52 years, FR, Serious)
+- SYNTH-6CBDB162CDB1 (Male, 20 years, JP, Serious)
+- SYNTH-70B781F976D8 (Female, 61 years, KR, Serious)
+- SYNTH-9AB76DE80D25 (Female, 56 years, BR, Serious)

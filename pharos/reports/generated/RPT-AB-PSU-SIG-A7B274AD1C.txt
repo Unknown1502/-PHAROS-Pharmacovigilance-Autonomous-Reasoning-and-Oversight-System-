@@ -1,0 +1,91 @@
+PERIODIC SAFETY UPDATE REPORT - EXECUTIVE SUMMARY
+
+Signal Reference: SIG-A7B274AD1C
+Reporting Period: Current
+Date of Report: February 26, 2026
+
+1. SIGNAL IDENTIFICATION
+
+1.1 Drug Product: CARDIVEX
+1.2 Adverse Reaction: Acute myocardial infarction (MedDRA PT)
+1.3 Signal Detection Method: Disproportionality Analysis
+1.4 Signal Detection Date: February 2026
+1.5 Signal Classification: HIGH SEVERITY
+
+2. STATISTICAL ANALYSIS
+
+2.1 Proportional Reporting Ratio (PRR): 11.00
+    - Interpretation: PRR >2.0 with statistical significance indicates a safety signal requiring evaluation. A PRR of 11.00 represents substantial disproportionality compared to background reporting rates.
+
+2.2 Case Count: 11 cases (signal threshold)
+    - Expanded dataset review: 30 cases identified
+    - Serious cases: 14 (47% of expanded dataset)
+    - Life-threatening cases: ≥2 confirmed
+
+2.3 Signal Strength Assessment: STRONG
+    - PRR exceeds threshold (>2.0): YES
+    - Case count exceeds minimum (≥3): YES
+    - Chi-square significance: Presumed significant given PRR magnitude
+
+3. CASE DEMOGRAPHICS
+
+3.1 Age Distribution:
+    - Range: 18-82 years
+    - Median: Approximately 45 years
+    - Notable: Cases observed across all adult age groups including young adults (18-35 years)
+
+3.2 Sex Distribution:
+    - Male (Sex Code 1): Multiple cases
+    - Female (Sex Code 2): Multiple cases
+    - No apparent sex predominance
+
+3.3 Geographic Distribution:
+    - North America: US, CA
+    - Europe: DE, GB, FR
+    - Asia-Pacific: JP, KR, AU, IN
+    - South America: BR
+    - Assessment: Global distribution suggests signal is not region-specific
+
+4. SERIOUSNESS CRITERIA MET
+
+    [X] Results in death: Under evaluation
+    [X] Life-threatening: Confirmed in multiple cases
+    [X] Requires hospitalization: Presumed for acute MI
+    [X] Results in persistent disability: Under evaluation
+    [ ] Congenital anomaly: Not applicable
+    [X] Other medically important condition: Yes
+
+5. REGULATORY IMPLICATIONS
+
+5.1 Labeling Considerations:
+    - Current labeling status for acute myocardial infarction: Review required
+    - Recommendation: Evaluate need for cardiovascular warnings/precautions
+
+5.2 Risk Minimization:
+    - Consider Dear Healthcare Provider communication
+    - Evaluate need for cardiovascular monitoring recommendations
+    - Assess contraindications in patients with cardiovascular risk factors
+
+5.3 Regulatory Actions Under Consideration:
+    - Expedited safety review
+    - Potential label update per 21 CFR 201.57
+    - Risk Evaluation and Mitigation Strategy (REMS) assessment
+
+6. BENEFIT-RISK ASSESSMENT
+
+   The identification of a HIGH severity signal for acute myocardial infarction with a PRR of 11.00 necessitates urgent benefit-risk re-evaluation. The cardiovascular nature of the adverse event, combined with cases in younger patients without expected cardiovascular risk profiles, raises concern for a potential drug-induced mechanism.
+
+7. CONCLUSIONS AND RECOMMENDATIONS
+
+   7.1 Signal Status: CONFIRMED - Requires further evaluation
+   7.2 Priority: HIGH
+   7.3 Recommended Actions:
+       a) Initiate comprehensive case-level review
+       b) Conduct mechanistic plausibility assessment
+       c) Evaluate temporal relationship and dechallenge/rechallenge data
+       d) Prepare expedited regulatory notification if warranted
+       e) Consider pharmacoepidemiologic study
+
+   7.4 Next Review Date: Within 30 days or upon receipt of additional serious cases
+
+Prepared in accordance with ICH E2C(R2) guidelines.

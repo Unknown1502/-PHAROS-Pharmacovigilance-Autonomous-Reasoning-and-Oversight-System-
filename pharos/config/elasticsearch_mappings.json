@@ -1,0 +1,220 @@
+{
+  "adverse_events": {
+    "settings": {
+      "analysis": {
+        "analyzer": {
+          "clinical_text_analyzer": {
+            "type": "custom",
+            "tokenizer": "standard",
+            "filter": ["lowercase", "stop", "snowball"]
+          },
+          "drug_name_analyzer": {
+            "type": "custom",
+            "tokenizer": "keyword",
+            "filter": ["lowercase", "trim"]
+          }
+        }
+      }
+    },
+    "mappings": {
+      "properties": {
+        "report_id": {
+          "type": "keyword"
+        },
+        "source": {
+          "type": "keyword",
+          "fields": {
+            "text": { "type": "text" }
+          }
+        },
+        "report_date": {
+          "type": "date",
+          "format": "strict_date_optional_time||epoch_millis"
+        },
+        "receive_date": {
+          "type": "date",
+          "format": "strict_date_optional_time||epoch_millis"
+        },
+        "ingested_at": {
+          "type": "date",
+          "format": "strict_date_optional_time"
+        },
+        "drug": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "text",
+              "analyzer": "clinical_text_analyzer",
+              "fields": {
+                "keyword": { "type": "keyword" },
+                "drug_name": { "type": "text", "analyzer": "drug_name_analyzer" }
+              }
+            },
+            "generic_name": {
+              "type": "text",
+              "analyzer": "clinical_text_analyzer",
+              "fields": { "keyword": { "type": "keyword" } }
+            },
+            "brand_name": {
+              "type": "keyword"
+            },
+            "indication": {
+              "type": "text",
+              "analyzer": "clinical_text_analyzer"
+            },
+            "dosage": {
+              "type": "keyword"
+            },
+            "route": {
+              "type": "keyword"
+            },
+            "role": {
+              "type": "keyword"
+            }
+          }
+        },
+        "reactions": {
+          "type": "nested",
+          "properties": {
+            "event_type": {
+              "type": "text",
+              "analyzer": "clinical_text_analyzer",
+              "fields": { "keyword": { "type": "keyword" } }
+            },
+            "meddra_pt": {
+              "type": "keyword"
+            },
+            "severity": {
+              "type": "keyword"
+            },
+            "outcome": {
+              "type": "keyword"
+            }
+          }
+        },
+        "patient": {
+          "type": "object",
+          "properties": {
+            "age": { "type": "float" },
+            "age_unit": { "type": "keyword" },
+            "sex": { "type": "keyword" },
+            "weight_kg": { "type": "float" }
+          }
+        },
+        "serious": {
+          "type": "boolean"
+        },
+        "serious_criteria": {
+          "type": "keyword"
+        },
+        "narrative": {
+          "type": "text",
+          "analyzer": "clinical_text_analyzer"
+        },
+        "narrative_embedding": {
+          "type": "dense_vector",
+          "dims": 1536,
+          "index": false
+        },
+        "primary_reaction": {
+          "type": "keyword",
+          "fields": { "text": { "type": "text", "analyzer": "clinical_text_analyzer" } }
+        },
+        "geo": {
+          "type": "object",
+          "properties": {
+            "country": { "type": "keyword" },
+            "country_code": { "type": "keyword" },
+            "state": { "type": "keyword" },
+            "city": { "type": "keyword" },
+            "location": { "type": "geo_point" }
+          }
+        },
+        "signal_flags": {
+          "type": "object",
+          "properties": {
+            "prr_score": { "type": "float" },
+            "ic_score": { "type": "float" },
+            "is_signal": { "type": "boolean" },
+            "signal_severity": { "type": "keyword" },
+            "detected_at": { "type": "date", "format": "strict_date_optional_time" },
+            "cluster_id": { "type": "keyword" }
+          }
+        },
+        "regulatory_status": {
+          "type": "keyword"
+        },
+        "report_hash": {
+          "type": "keyword"
+        }
+      }
+    }
+  },
+  "signals": {
+    "mappings": {
+      "properties": {
+        "signal_id": { "type": "keyword" },
+        "drug_name": { "type": "keyword" },
+        "event_type": { "type": "keyword" },
+        "prr_score": { "type": "float" },
+        "ic_score": { "type": "float" },
+        "case_count": { "type": "integer" },
+        "severity": { "type": "keyword" },
+        "detected_at": { "type": "date", "format": "strict_date_optional_time" },
+        "temporal_window_start": { "type": "date", "format": "strict_date_optional_time||epoch_millis" },
+        "temporal_window_end": { "type": "date", "format": "strict_date_optional_time||epoch_millis" },
+        "geo_cluster": {
+          "type": "object",
+          "properties": {
+            "centroid": { "type": "geo_point" },
+            "countries": { "type": "keyword" },
+            "radius_km": { "type": "float" }
+          }
+        },
+        "status": { "type": "keyword" },
+        "related_report_ids": { "type": "keyword" },
+        "analyst_reasoning": { "type": "text" },
+        "report_id": { "type": "keyword" },
+        "action_taken": { "type": "keyword" },
+        "acknowledged_by": { "type": "keyword" },
+        "acknowledged_at": { "type": "date", "format": "strict_date_optional_time" }
+      }
+    }
+  },
+  "regulatory_reports": {
+    "mappings": {
+      "properties": {
+        "report_id": { "type": "keyword" },
+        "signal_id": { "type": "keyword" },
+        "report_type": { "type": "keyword" },
+        "drug_name": { "type": "keyword" },
+        "event_type": { "type": "keyword" },
+        "generated_at": { "type": "date", "format": "strict_date_optional_time" },
+        "generated_by": { "type": "keyword" },
+        "content_text": { "type": "text" },
+        "content_json": { "type": "object", "enabled": false },
+        "pdf_path": { "type": "keyword" },
+        "status": { "type": "keyword" },
+        "submitted_at": { "type": "date", "format": "strict_date_optional_time" }
+      }
+    }
+  },
+  "action_audit_log": {
+    "mappings": {
+      "properties": {
+        "event_id": { "type": "keyword" },
+        "timestamp": { "type": "date", "format": "strict_date_optional_time" },
+        "agent": { "type": "keyword" },
+        "action_type": { "type": "keyword" },
+        "signal_id": { "type": "keyword" },
+        "drug_name": { "type": "keyword" },
+        "severity": { "type": "keyword" },
+        "destination": { "type": "keyword" },
+        "payload_summary": { "type": "text" },
+        "success": { "type": "boolean" },
+        "response_code": { "type": "integer" },
+        "escalated": { "type": "boolean" }
+      }
+    }
+  }
+}
